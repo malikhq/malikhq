@@ -50,5 +50,4 @@ DevOps, Platform, and Site Reliability Engineer with experience building scalabl
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=malikhq\&layout=compact)
 
 ---
-
 > Building reliable, observable, and scalable systems.
