@@ -8,7 +8,7 @@ DevOps, Platform, and Site Reliability Engineer with experience building scalabl
 
 ## Contact
 
-* Email: [abdulmalik.ibikunle@@gmail.com](mailto:abdulmalik.ibikunle@@gmail.com) 📧
+* Email: [abdulmalik.ibikunle@@gmail.com](mailto:abdulmalik.ibikunle@gmail.com) 📧
 * LinkedIn: [Abdulmalik Ibikunle](https://linkedin.com/in/abdulmalik-ibikunle-8a6894177) ![LinkedIn](https://img.shields.io/badge/-LinkedIn-blue)
 * Website: [malikhq.netlify.app](https://malikhq.netlify.app/) 🌐
 
